@@ -57,3 +57,5 @@ LAT_OFFSET = 0 #Do not change! Make sure this is zero!
 LONG_OFFSET = 0 #Do not change! Make sure this is zero!
 ALT_OFFSET = 0 #Do not change! Make sure this is zero!
 ```
+
+From there, you can rerun `./start_rx.sh` and the software will take the config changes into account. Next time you run it, you do not need to configure anything. Simply run `./start_rx.sh`. 
