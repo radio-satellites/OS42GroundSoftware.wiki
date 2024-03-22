@@ -20,9 +20,8 @@ From there, you will need to install the following python packages with pip (or 
 ```
 PysimpleGUI
 psutil
-platform
 pyperclip
-pysondehub
+sondehub
 pillow
 pyserial
 ```
